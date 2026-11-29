@@ -1,5 +1,7 @@
 # Lead File Import Checker MCP Server
 
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-lead-file-import-checker/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-lead-file-import-checker)
+
 [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-lead-file-import-checker)](https://www.npmjs.com/package/@mambalabsdev/mcp-lead-file-import-checker) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-lead-file-import-checker)](https://github.com/mambalabsdev/mcp-lead-file-import-checker/blob/main/LICENSE)
 
 An MCP server for the Mamba Labs Lead File Import Checker actor on Apify. Give it lead rows, a CSV link, or an Apify dataset. Every row comes back with an import, review, or reject verdict and the issues behind it, so only clean rows reach your CRM or sequencer.
