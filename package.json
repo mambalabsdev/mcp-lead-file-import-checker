@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-lead-file-import-checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Lead File Import Checker. Check a lead list before a CRM or sequencer import: duplicates, email syntax, free, role, and disposable addresses, MX, parked sites, company match. One verdict per row. Runs on Apify.",
   "type": "module",
   "bin": {
