@@ -1,6 +1,6 @@
 # Lead File Import Checker MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-lead-file-import-checker/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-lead-file-import-checker)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-lead-file-import-checker/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-lead-file-import-checker) <a href="https://serverdex.io/server/com-mambabuilt-mcp-lead-file-import-checker?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Lead File Import Checker: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-lead-file-import-checker)](https://www.npmjs.com/package/@mambalabsdev/mcp-lead-file-import-checker) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-lead-file-import-checker)](https://github.com/mambalabsdev/mcp-lead-file-import-checker/blob/main/LICENSE)
 
