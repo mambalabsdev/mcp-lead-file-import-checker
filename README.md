@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Lead File Import Checker actor on Apify. Give it lead rows, a CSV link, or an Apify dataset. Every row comes back with an import, review, or reject verdict and the issues behind it, so only clean rows reach your CRM or sequencer.
 
+![Lead File Import Checker output sample](docs/screenshots/lead-file-import-checker.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
