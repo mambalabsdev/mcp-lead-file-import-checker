@@ -21,7 +21,7 @@ An MCP server for the Mamba Labs Lead File Import Checker actor on Apify. Give i
 
 ## What it does
 
-Checks per row: email syntax, duplicates (the way inboxes see them, so `Jane+x@Stripe.com` matches `jane@stripe.com`), free mail, role inboxes, disposable domains, DNS and MX for the email domain, one homepage read per company domain for live, parked, and company name checks, missing required fields, and stale dates. It does not verify mailboxes and never contacts a mail server. All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
+Checks per row: email syntax, duplicates (the way inboxes see them, so `Jane+x@Stripe.com` matches `jane@stripe.com`), free mail, role inboxes, disposable domains, DNS and MX for the email domain with the mailbox provider (`email_provider`), a likely typo of a common mail domain (`email_domain_typo_of`), one homepage read per company domain for live, parked, and company name checks, missing required fields, and stale dates. It does not verify mailboxes and never contacts a mail server. All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
 
